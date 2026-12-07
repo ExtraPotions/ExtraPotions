@@ -1,4 +1,4 @@
-# ExtraPotions
+# ExtraPotions Userscripts
 
 Userscripts by expDARE. Each one needs a userscript manager: [Violentmonkey](https://violentmonkey.github.io/get-it/) or [Tampermonkey](https://www.tampermonkey.net/).
 
